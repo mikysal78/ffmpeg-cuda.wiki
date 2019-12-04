@@ -44,3 +44,8 @@ I passaggi sono:
 * usare la role ffmpeg-cuda
 
 Se fallisce perchè non trova nvcc riavviare la macchina e rilanciare la role.
+
+Alla fine di tutto troverai in /usr/local/bin/ il file "videoconverder"
+Se hai una directory con diversi file video che vuoi convertire spostati via shell in quella directory e lancia il comando:
+videoconverter
+Puoi scegliere in quale formato vuoi convertire i tuoi file.
