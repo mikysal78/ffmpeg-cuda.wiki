@@ -25,7 +25,7 @@ kill "PID ID"
 Il driver comunque tenta di disabilitare nouveau creando il file /etc/modprobe.d/nvidia-installer-disable-nouveau.conf
 devi eseguire il comando "update-initramfs -u" prima di riavviare in modo che non viene caricato nel kernel
 
-Quando installi cuda ricordati di disabilitare i driver (li hai già installati) e volendo puoi anche togliere i sample.
+Quando installi cuda puoi anche togliere i sample.
 
 Quando ti informa che devi aggiungere:
 Please make sure that
