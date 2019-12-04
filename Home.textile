@@ -15,7 +15,7 @@ apt-get update && apt-get -y dist-upgrade
 Installare gli headers del kernel in uso con il comando:
 apt-get install linux-headers-$(uname -r)
 Disinstallare ogni driver nvidia e installare i Driver e Cuda prendendo i file run dal sito nvidia.com
-Per disinstallare una il comando:
+Per disinstallare usa il comando:
 apt-get purge nvidia-*
 
 Quando installare i driver è facile che non va a buon fine perchè è in esecuzione X.
